@@ -1,0 +1,8 @@
+Stockfish 19 lite single-threaded, stockfish.js npm release 19.0.1.
+Original unmodified JS/WASM assets: https://www.npmjs.com/package/stockfish/v/19.0.1
+Source: https://github.com/nmrugg/stockfish.js/tree/v19.0.1
+Engine authors: Stockfish contributors, Nathan Rugg and stockfish.js contributors.
+License: GNU General Public License version 3, see Copying.txt.
+Corresponding source, build scripts and the embedded lite NNUE network are included in stockfish-19.0.1-source.tar.gz.
+Build with Emscripten 6.0.9: node build.js --lite --single-threaded --no-split
+Network source: https://tests.stockfishchess.org/api/nn/nn-61e7af4bb97d.nnue
