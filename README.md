@@ -10,7 +10,7 @@
 ![Universal](https://img.shields.io/badge/Universal-Intel%20%2B%20Apple%20Silicon-7fba94?style=flat-square)
 ![Offline](https://img.shields.io/badge/Работает-офлайн-d28a73?style=flat-square)
 
-[**Скачать для Mac ↗**](https://github.com/AndromedaOne1/PGN-Reader/releases/tag/v1.6.3) · [Установка](INSTALL.md)
+[**Сайт приложения ↗**](https://andromedaone1.github.io/pgn-reader-site/) · [**Скачать для Mac ↗**](https://github.com/AndromedaOne1/PGN-Reader/releases/tag/v1.6.3) · [Установка](INSTALL.md)
 
 </div>
 
@@ -47,3 +47,6 @@
 ---
 
 <sub>[Сторонние компоненты и лицензии](third-party/README.md)</sub>
+
+
+<sub>Сайт проекта сохранён в папке [website](website/). Рабочая версия: [andromedaone1.github.io/pgn-reader-site](https://andromedaone1.github.io/pgn-reader-site/).</sub>
